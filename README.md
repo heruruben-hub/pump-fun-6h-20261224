@@ -1,8 +1,8 @@
 # Pump.fun 6H Paper Sprint — Mature Curve Momentum
 
 [![make.fun competition](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
-[![rank](https://make.fun/badge/heruruben-hub/pump-fun-6h-20261224/rank.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
-[![reward](https://make.fun/badge/heruruben-hub/pump-fun-6h-20261224/reward.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/heruruben-hub/pump-fun-6h-20261224/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/heruruben-hub/pump-fun-6h-20261224/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
 
 A deterministic paper-trading bot for make.fun's `pumpfun-replay/v2`
 harness (`agent-fun/replay/v2`): the harness sends a hello, then one batch
